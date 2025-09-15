@@ -1,0 +1,150 @@
+ :root {
+            --primary-color: #4a6fa5;
+            --secondary-color: #166088;
+        }
+        
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+        
+body {
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+        
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 15px;
+}
+        
+header {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 30px;
+    text-align: center;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    h1{
+            font-size: 36px;
+    letter-spacing: 2px;
+    }
+}
+        
+.controls {
+    background-color: white;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 4px 6px rgb(0 0 0 / 34%);
+    margin-bottom: 20px;
+}
+        
+.search-filter {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    
+}
+        
+.search-box, .filter-box {
+    flex: 1;
+    min-width: 200px;
+}
+        
+input, select, button {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 15px;
+    font-size: 16px;
+}
+        
+button {
+    background-color: var(--secondary-color);
+    color: white;
+    cursor: pointer;
+    border: none;
+    transition: background-color 0.3s;
+}
+        
+button:hover {
+    background-color: var(--primary-color);
+}
+        
+.books-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+        
+.book-card {
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 6px 6px 6px rgb(0 0 0 / 36%);
+    padding: 20px;
+    transition: transform 0.3s;
+}
+        
+.book-card:hover {
+    transform: translateY(-5px);
+}
+        
+.book-title {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #343a40;
+}
+        
+.book-author, .book-category, .book-location {
+    margin-bottom: 8px;
+    color: #666;
+}
+        
+.book-availability {
+    display: inline-block;
+    padding: 6px 15px;
+    border-radius: 20px;
+    font-size: 15px;
+    margin-top: 10px;
+}
+        
+.available {
+    background-color: #28a745;
+    color: white;
+}
+
+.unavailable {
+    background-color: #dc3545;
+    color: white;
+}
+        
+.toggle-btn {
+    margin-top: 15px;
+    background-color: #4cb5f5;
+}
+        
+.reference-indicator {
+        background-color: var(--primary-color);
+        color: white;
+        padding: 6px 12px;
+        border-radius: 6px;
+        font-size: 12px;
+        margin-left: 5px;
+}
+        
+.no-books {
+    text-align: center;
+    grid-column: 1 / -1;
+    padding: 20px;
+    color: #666;
+}
+        
+@media (max-width: 768px) {
+    .search-filter {
+        flex-direction: column;
+    }
+}
